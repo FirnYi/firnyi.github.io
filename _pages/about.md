@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 # 👋 About Me
-I am a fourth-year Ph.D. candidate at the School of Computer Science, Peking University, 
+I am a fifth-year Ph.D. candidate at the School of Computer Science, Peking University, 
 under the supervision of [Prof. Jie Zhang](https://jiezhang-camel.github.io). 
 
 My **research interests** lie in AI infra, storage systems, and computer architectures, especially the following areas:
@@ -24,6 +24,7 @@ My **research interests** lie in AI infra, storage systems, and computer archite
 <br/>
 
 # 🔥 News
+- *2026.09*: &nbsp;🎉🎉 Receive the Ant Intech Scholarship - Future. <font class="news-tag-honor">&nbsp;Honor&nbsp;</font>
 - *2026.03*: &nbsp;🎉🎉 Espresso is accepted by OSDI 2026. <font class="news-tag-paper">&nbsp;Paper&nbsp;</font>
 - *2025.10*: &nbsp;🎉🎉 Receive the National Scholarship for Ph.D. Students. <font class="news-tag-honor">&nbsp;Honor&nbsp;</font>
 - *2025.05*: &nbsp;🎉🎉 The extended version of ScalaAFA is accepted by ACM TOS. <font class="news-tag-paper">&nbsp;Paper&nbsp;</font>
@@ -72,6 +73,7 @@ My **research interests** lie in AI infra, storage systems, and computer archite
 <br/>
 
 # 🎖 Honors and Awards
+- *2026.09*: Ant Intech Scholarship - Future (蚂蚁Intech奖学金-Future, Top 20 in the world)
 - *2025.10*: China National Scholarship of Ph.D. Students (国家奖学金)
 - *2024.12*: National Natural Science Foundation of China (NSFC) for Ph.D. Students (国家自然科学基金青年学生项目(博士生))
 - *2024.09*: Excellent Student of Peking University (三好学生)
