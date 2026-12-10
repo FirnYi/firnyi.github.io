@@ -36,6 +36,11 @@ My **research interests** lie in AI infra, storage systems, and computer archite
 <br/>
 
 # 📝 Publications 
+- <div><font class="publication-tag-preprint">&nbsp;Preprint&nbsp;</font>&nbsp;<i>GNStor: Design of GPU-Native High-Performance Remote All-Flash Array.</i>&nbsp;📄&nbsp;<a href="https://arxiv.org/abs/2606.04908">Paper</a></div>
+👤&nbsp; ***Shushu Yi***, Wenbo Wu, Guoci Chen, Junrong Zhu, Shengwen Liang, Mao Bo, Chenying Huan, Chen Tian, Jie Zhang
+<!-- <br/>
+<strong class="publication-note">Similar GPU-native NVMe over RDMA designs are used in MFlashKV</strong> -->
+<!-- <br/> -->
 - <div><font class="ccf-a">&nbsp;CCF-A&nbsp;</font>|<font class="publication-tag-conf">&nbsp;OSDI 2026&nbsp;</font>&nbsp;<i>Espresso: Constructing Cost-Efficient CXL JBOF via Inter-SSD Computing Resource Sharing.</i>&nbsp;📄&nbsp;<a href="https://www.usenix.org/system/files/osdi26-yi.pdf">Paper</a>&nbsp;📽️&nbsp;<a href="https://www.usenix.org/system/files/osdi26_slides-yi.pdf">Slides</a>&nbsp;📁&nbsp;<a href="https://github.com/ChaseLab-PKU/Espresso">Codes</a></div>
 👤&nbsp; ***Shushu Yi***, Yuda An, Li Peng, Xiurui Pan, Qiao Li, Jieming Yin, Guangyan Zhang, Wenfei Wu, Chenxi Wang, Diyu Zhou, Zhenlin Wang, Xiaolin Wang, Yingwei Luo, Ke Zhou, Jie Zhang
 - <div><font class="ccf-a">&nbsp;CCF-A&nbsp;</font>|<font class="publication-tag-conf">&nbsp;FAST 2026&nbsp;</font>&nbsp;<i>Xerxes: Extensive Exploration of Scalable Hardware Systems with CXL-Based Simulation Framework.</i>&nbsp;📄&nbsp;<a href="https://www.usenix.org/system/files/fast26-an.pdf">Paper</a></div>

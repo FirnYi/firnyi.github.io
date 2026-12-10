@@ -178,6 +178,31 @@ h1:before, .anchor:before {
     font-size: 10pt;
 }
 
+.publication-tag-preprint {
+    background-color: #6f42a1;
+    color: white;
+    font-family: Arial;
+    font-size: 10pt;
+    border-width: 0.5px;
+}
+
+.publication-tag-preprint:hover {
+    background-color: white;
+    border-color: #6f42a1;
+    border-style: solid;
+    border-width: 0.5px;
+    color: #6f42a1;
+    font-family: Arial;
+    font-size: 10pt;
+}
+
+.publication-note {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 0.95em;
+    font-weight: 700;
+    color: #b85c00;
+}
+
 .ccf-a {
     background-color: #5D74A2;
     color: white;
