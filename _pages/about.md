@@ -19,7 +19,7 @@ My **research interests** lie in AI infra, storage systems, and computer archite
 - All-flash array (AFA)
 - Compute express link (CXL)
 
-<p class="important-notice">📢📢 I'm currently on the job market and open to opportunities in AI infra (especially storage-related), including industry positions, postdoctoral fellowships, and faculty roles. Please feel free to contact me.</p>
+<p class="important-notice">📢📢 I'm currently seeking industry positions in AI infrastructure, particularly in storage-related areas. Please feel free to contact me.</p>
 
 <br/>
 
