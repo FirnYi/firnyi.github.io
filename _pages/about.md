@@ -16,10 +16,10 @@ under the supervision of [Prof. Jie Zhang](https://jiezhang-camel.github.io).
 My **research interests** lie in AI infra, storage systems, and computer architectures, especially the following areas:
 
 - GPU-native storage stack
-- All-flash array (AFA)
-- Compute express link (CXL)
+- KV cache offloading
+- SSD and all-flash array (AFA)
 
-<p class="important-notice">📢📢 I'm currently seeking industry positions in AI infrastructure, particularly in storage-related areas. Please feel free to contact me.</p>
+<p class="important-notice">📢📢 I'm currently seeking industry positions in AI infrastructure, particularly in storage-related areas (e.g., offloading KV cache to SSD). Please feel free to contact me.</p>
 
 <br/>
 
